@@ -1,6 +1,6 @@
 # Innoverius Documentation
 
-Guides for using and configuring Innoverius.
+Choose a feature to learn what you can do with it and how to set it up.
 
 ## [Case Management](case-management.md)
 

@@ -2,7 +2,7 @@
 
 ## Objective
 
-Review email, link messages to cases, and coordinate follow-up from Innoverius.
+Review email, link messages to cases, and coordinate follow-up from Innoverius so users can see what has been handled and what still needs attention.
 
 [Watch the Legal Communication playlist](https://www.youtube.com/playlist?list=PLtvryzZanUaSUt9MHJbE2SzKs_lPp-zEK).
 
@@ -22,7 +22,7 @@ Innoverius can assign an email automatically when it replies to a message alread
 
 ### Mailboxes
 
-Under **Triage → Configuration → Mailboxes**, set the mailbox **Name**, the **Users** who can access its email, and the connected **Servers** that import messages.
+Mailboxes control which users can review imported mail and which servers supply it. Under **Triage → Configuration → Mailboxes**, use **Name** to identify the mailbox, **Users** to grant access, and **Servers** to choose its sources.
 
 ### Chatter
 
@@ -33,9 +33,9 @@ Under **Triage → Configuration → Mailboxes**, set the mailbox **Name**, the 
 
 ## Setup
 
-Configure the Microsoft 365 connection and mailboxes before enabling automatic filing in Triage and Cases.
+Configure the Microsoft 365 connection and mailboxes in this order so Innoverius can send, receive, and file correspondence.
 
-1. [Configure OAuth](configure-oauth.md)
-2. [Configure mail account](configure-mail-account.md)
-3. [Authorize mailservers](authorize-mailservers.md)
-4. [Configure mail autosave](configure-mail-autosave.md)
+1. [Configure OAuth](configure-oauth.md) so Microsoft 365 can authorize Innoverius to use connected accounts.
+2. [Configure mail account](configure-mail-account.md) so replies, delivery failures, and notifications use the intended aliases.
+3. [Authorize mailservers](authorize-mailservers.md) to connect each account used for incoming or outgoing mail.
+4. [Configure mail autosave](configure-mail-autosave.md) so incoming and sent messages are saved in **Triage** and **Cases**.

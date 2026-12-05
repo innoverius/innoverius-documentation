@@ -2,7 +2,7 @@
 
 ## Objective
 
-Use analyses, roles, instructions, and workflows to research, review, and draft within a legal case.
+Research, review, and draft within a legal case using analyses, roles, instructions, and workflows. Reuse your firm's approach across matters and keep the results available for review on the case.
 
 [Watch the Legal Intelligence playlist](https://www.youtube.com/playlist?list=PLtvryzZanUaTu_M6ZUe_1UdKL8YeethWy).
 
@@ -20,13 +20,15 @@ Use the chatter to review earlier requests and responses. Earlier versions recor
 
 - A **workflow** is a sequence of analysis steps with human review. A step can use an earlier result as input.
 - An **instruction** specifies the task, prerequisite instructions, rules, and expected output. Reuse it across analyses.
-- A **role** defines the professional function, reasoning method, and constraints to apply. Pair it with an instruction appropriate to the task.
+- A **role** defines the professional function, reasoning method, and constraints to apply. Pair it with a task-specific instruction so the same role can support different tasks.
 
 ## Setup
 
-Set up the model provider, then organise source material in [Cases](case-management.md#documents) and prepare the workflows your firm will use.
+[Configure analyses and workflows](#configure-analyses-and-workflows) to connect the model provider, make source material available from [Cases](case-management.md#documents), and prepare reusable tasks for your firm.
 
-1. In **Case Intelligence → Configuration → Providers**, set up the provider connection and credentials. In earlier versions of **Legal Intelligence**, use **Legal Intelligence → Settings → Model Provider** to select OpenAI or Google and enter the API key.
-2. In **Cases**, add knowledge-source cases for materials such as legislation, case law, and scholarship. Select the relevant **Source Cases** on the analysis. In earlier versions of **Legal Intelligence**, first prepare those documents from **Cases** using **Action → Embed Documents**.
-3. Review the sample **Roles**, **Instructions**, and **Workflows**. Duplicate examples and adapt them to the firm’s practice and drafting procedures.
-4. Run a test analysis on a sample case. Review its output and compare the cited material with the source documents before using the workflow in practice.
+### Configure analyses and workflows
+
+1. In **Case Intelligence → Configuration → Providers**, set up the provider connection and credentials so Innoverius can send analysis requests to the model. In earlier versions of **Legal Intelligence**, use **Legal Intelligence → Settings → Model Provider** to select OpenAI or Google and enter the API key.
+2. In **Cases**, add knowledge-source cases for materials such as legislation, case law, and scholarship. Select the relevant **Source Cases** on the analysis to make their material available as context. In earlier versions of **Legal Intelligence**, first prepare those documents from **Cases** using **Action → Embed Documents**.
+3. Review the sample **Roles**, **Instructions**, and **Workflows**. Duplicate the examples you want to use and adapt the copies so the tasks and review stages follow the firm’s practice and drafting procedures.
+4. Run a test analysis on a sample case to verify that the workflow produces the expected output. Compare the cited material with the source documents before using the workflow in practice.

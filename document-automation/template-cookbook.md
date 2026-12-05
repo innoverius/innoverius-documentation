@@ -1,6 +1,6 @@
 # Template Cookbook
 
-Use these building blocks to combine fixed legal wording with values that change during generation. See [Transform a Word template](template-transformation.md) for designing a template and [Template Syntax](template-syntax.md) for the full expression reference.
+Choose a building block based on where the content comes from and how it should change. Use record or system fields for data already available, questions for author input, snippets for shared Word content, and logic to control what appears. See [Transform a Word template](template-transformation.md) for the conversion procedure and [Template Syntax](template-syntax.md) for the expression reference.
 
 ## Static text
 
@@ -18,7 +18,7 @@ Use fields from the template’s active record and its relations to insert data 
 
 ## System data
 
-System fields use the `system_` prefix.
+System fields supply values such as the current date and active company at generation time, so the template can fill them in automatically. Their names use the `system_` prefix.
 
 | Value | Example |
 | --- | --- |
@@ -55,7 +55,7 @@ For multi-selection questions, loop over the selected records.
 | Users | `user in question_users`, `{{ user.name }}` |
 | Collections | `collection in question_collections`, `{{ collection.total_balance }}` |
 
-Use structured questions where possible and keep the number of questions manageable.
+Use structured questions where possible so answers come in the format the template expects. Ask only for information the document needs to keep generation quick.
 
 ## Snippets
 

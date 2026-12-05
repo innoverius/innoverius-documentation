@@ -2,7 +2,7 @@
 
 ## Objective
 
-Generate editable Word documents using record data, system fields, user answers, and reusable snippets.
+Generate editable Word documents using record data, system fields, user answers, and reusable snippets so you can reuse standard wording and layout across matters.
 
 [Watch the Document Automation playlist](https://www.youtube.com/playlist?list=PLtvryzZanUaTfp_oeW-s0XOtQcoN3vDjh).
 
@@ -26,13 +26,13 @@ A snippet is a reusable Word fragment, such as a clause or signature block. Stor
 
 ### Generate a document
 
-1. Ensure a template exists for the applicable record model.
-2. From an Odoo record, choose **Action → Generate Document** and select a template. From a template in Word, use **Generate Document** and select a record.
-3. Complete the template’s questions. Open the generated Word file and review populated fields, optional sections, and formatting before finalizing it.
+1. Check that the template uses the applicable record model so its fields can read the data you need.
+2. From an Odoo record, choose **Action → Generate Document** and select the template whose wording and layout you want. If you start from a template in Word, use **Generate Document** and select the record that should supply the data.
+3. Answer the template’s questions to supply information the record and system cannot provide. Open the generated Word file and check that populated fields, optional sections, and formatting match the intended document before finalising it.
 
 ## Setup
 
-Choose the record model and prepare a Word template for each type of document you want to generate. Use the following guides to build and check your templates.
+Choose the record model so the template can access the right fields. Prepare a Word template for each type of document so each output uses the intended wording and layout.
 
 1. [Transform a Word template](template-transformation.md) shows how to analyse an existing document and prepare it for automation.
 2. [Template Cookbook](template-cookbook.md) explains the building blocks and gives examples for common questions and snippets.

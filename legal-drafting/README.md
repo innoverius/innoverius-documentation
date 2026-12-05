@@ -2,7 +2,7 @@
 
 ## Objective
 
-Draft legal documents and emails in Microsoft Word and Outlook using case information, templates, and AI assistance.
+Draft legal documents and emails in Microsoft Word and Outlook using case information, templates, and AI assistance so you can reuse existing material as you work.
 
 [Watch the Legal Drafting playlist](https://www.youtube.com/playlist?list=PLtvryzZanUaROdat28gENveczTpKa2JXf).
 
@@ -28,7 +28,5 @@ Incoming mail can be imported and linked automatically through [Triage](../legal
 
 ## Setup
 
-Deploy the add-ins through Microsoft 365. Configure how files open on the workstations that use them.
-
-1. [Install Microsoft Add-ins](install-microsoft-add-ins.md)
-2. [Configure Opening Documents](configure-opening-documents.md)
+1. [Install Microsoft Add-ins](install-microsoft-add-ins.md) through Microsoft 365 so the intended users can access Innoverius in Word and Outlook.
+2. [Configure Opening Documents](configure-opening-documents.md) on those users' workstations so case files open in the intended desktop applications.

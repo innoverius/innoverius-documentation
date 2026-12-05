@@ -1,6 +1,6 @@
 # Template Syntax
 
-Innoverius processes Jinja expressions and Word-specific tags in a Word template to produce an editable document.
+Use Jinja expressions to insert values and control which content appears in a generated Word document. Use Word-specific tags when the template needs to insert a formatted snippet or repeat an entire table row.
 
 ## Expressions and context
 
@@ -89,7 +89,7 @@ Use `for` to repeat content. Filter items inline when only part of a collection 
 
 ## Filters and tests
 
-Use a pipe to transform a value. You can chain filters, as in `{{ name|upper|replace(' ', '_') }}`.
+Use a pipe to apply a filter to a value, for example to format text before it appears in the document. Chain filters to apply them in order, as in `{{ name|upper|replace(' ', '_') }}`.
 
 | Operation | Examples |
 | --- | --- |
@@ -127,7 +127,7 @@ Insert a snippet in its own paragraph using the `{{p …}}` tag.
 
 ### Table row loops
 
-Put the opening and closing `tr` tags in separate table rows. Put the fields that repeat in the row between them. The tag rows are removed from the generated table.
+Put the opening and closing `tr` tags in separate table rows so each tag can control the loop without appearing in the generated table. Put the fields that repeat in the row between them so the template generates one row per item.
 
 | Row | Contents |
 | --- | --- |

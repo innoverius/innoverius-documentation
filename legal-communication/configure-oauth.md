@@ -1,39 +1,38 @@
 # Configure OAuth
 
-Register a Microsoft Entra application so Microsoft 365 can authorise Innoverius to send and receive mail for the connected accounts.
+## Objective
+
+Register a Microsoft Entra application so Microsoft 365 can authorize Innoverius to send and receive mail for the connected accounts. Use delegated permissions so users authorize access through their Microsoft accounts.
 
 ## Prerequisites
 
-- A Microsoft 365 administrator who can register applications, set permissions, and assign users.
-- Access to **Settings** in Innoverius and the deployment’s URL.
+- Microsoft 365 administrator access to register the application, set its permissions, and assign users.
+- Access to **Settings** in Innoverius to enter the application credentials, and the deployment URL to set the OAuth callback.
 
 ## Steps
 
 ### Register the application
 
-1. Sign in to the [Azure portal](https://portal.azure.com/) and open **Microsoft Entra ID → App registrations**.
-2. Create a registration with a name such as **Innoverius Email Integration**.
-3. For the setup described here, select **Accounts in any organizational directory and personal Microsoft accounts**.
-4. Under **Redirect URI**, choose **Web** and enter the callback URL. Replace the placeholder with your Innoverius subdomain.
+1. In the [Azure portal](https://portal.azure.com/), open **Microsoft Entra ID → App registrations** and create a registration so Microsoft can identify Innoverius during authorization. Give it a recognisable name such as **Innoverius Email Integration**.
+2. Select **Accounts in any organizational directory and personal Microsoft accounts** to allow the account types covered by this setup.
+3. Under **Redirect URI**, choose **Web** and enter the callback URL so Microsoft returns users to your Innoverius deployment after authorization. Replace the placeholder with your Innoverius subdomain.
 
    ```text
    https://<your-innoverius-subdomain>.innoverius.cloud/microsoft_outlook/confirm
    ```
 
-5. Click **Register**. Copy the **Application (client) ID** from **Overview**.
+4. Click **Register**, then copy the **Application (client) ID** from **Overview**. Innoverius uses it to identify this registration.
 
 ### Set permissions and assign users
 
-1. Go to **API permissions → Add a permission → Microsoft Graph → Delegated permissions**.
-2. Add `SMTP.Send` and `IMAP.AccessAsUser.All`. Keep the default `User.Read` permission.
-3. Open **Microsoft Entra ID → Enterprise applications** and select the new app.
-4. Go to **Users and groups → Add user/group**, select the people or groups that will use Outlook with Innoverius, and click **Assign**.
+1. In **API permissions → Add a permission → Microsoft Graph → Delegated permissions**, add `SMTP.Send` for sending mail and `IMAP.AccessAsUser.All` for accessing the mailbox. Keep the default `User.Read` permission for reading the signed-in user's profile.
+2. In **Microsoft Entra ID → Enterprise applications**, select the new app and open **Users and groups → Add user/group**. Select the people or groups who will use Outlook with Innoverius and click **Assign** to give them access to the application.
 
 ### Set the client secret in Innoverius
 
-1. In the app registration, go to **Certificates & secrets → New client secret**.
-2. Enter a description and choose an expiration consistent with your tenant policy.
-3. Click **Add**. Copy the secret’s **Value** immediately and store it securely. Use that value when configuring Innoverius.
-4. In **Settings → General Settings → E-mails**, enable **Use Custom Email Servers** and **Use Outlook Server**, then save.
-5. Enter the **Client ID** and **Client Secret** and save.
+1. In the app registration, go to **Certificates & secrets → New client secret** to create the credential Innoverius will use with the registration.
+2. Enter a description that identifies the secret and choose an expiration consistent with your tenant policy.
+3. Click **Add**, then copy the secret’s **Value** immediately and store it securely so you can enter it in Innoverius.
+4. In **Settings → General Settings → E-mails**, enable **Use Custom Email Servers** and **Use Outlook Server**, then save to enable the Outlook connection settings.
+5. Enter the **Application (client) ID** as **Client ID** and the secret’s **Value** as **Client Secret**, then save so Innoverius can use the registered application.
 6. Verify OAuth by connecting an account and testing its connection as described in [Authorize mailservers](authorize-mailservers.md).

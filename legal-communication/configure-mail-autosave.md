@@ -1,17 +1,19 @@
 # Configure mail autosave
 
+## Objective
+
 Save incoming and sent correspondence as documents in **Triage** and **Cases**. Use a separate server record for each direction so Innoverius can read the correct folder and track its import position separately.
 
 ## Prerequisites
 
-- [Authorise the mailbox in Innoverius](authorize-mailservers.md).
+- [Authorize the mailbox in Innoverius](authorize-mailservers.md) so Innoverius can read its incoming and sent folders.
 
 ## Steps
 
 ### Configure incoming server records
 
-1. Create two **Incoming Mail Servers** records for the mailbox. Use Outlook OAuth or IMAP.
-2. On the **Case Management** tab of each record, enable **Save as Document** and set its folder and direction.
+1. Create two **Incoming Mail Servers** records for the mailbox, one to read incoming messages and one to read sent messages. Use Outlook OAuth or IMAP.
+2. On the **Case Management** tab of each record, enable **Save as Document** to create a document for each imported message. Set **Folder Name** to the folder the server should read and **Folder Role** to the direction Innoverius should assign to those messages.
 
    | Server record | Folder Name | Folder Role |
    | --- | --- | --- |
@@ -24,11 +26,11 @@ Save incoming and sent correspondence as documents in **Triage** and **Cases**. 
 
 ### Configure mailboxes
 
-1. In **Triage → Configuration → Mailboxes**, enter a **Name**, add the **Users** who should have access, and select the incoming **Servers** that feed the mailbox.
+1. In **Triage → Configuration → Mailboxes**, enter a **Name** users can recognise. Add the **Users** who should be able to review the messages and select the incoming **Servers** that should supply them.
 
 ### Verify mail import
 
 1. Click **Fetch Now** on each server. The first run can set its starting position. After subsequent imports, verify **Last UID** advances to the last processed IMAP UID. Scheduled imports use the saved position to resume fetching.
-2. Test an incoming message without a case reference or linked reply. Expect **To Check** in **Triage** and a record under **Unassigned Documents** in **Cases**.
-3. Test an incoming reply to a linked message or an incoming message with a valid case reference. Verify it is attached to the expected case. In versions that automatically mark matched incoming messages as checked, verify the message also appears as **Checked** in Triage.
-4. Test sent messages with and without a valid case reference. With automatic checking for outgoing mail enabled, both should appear as **Checked**. The message with a reference should appear on the case, and the other should appear under **Unassigned Documents**.
+2. Test an incoming message without a case reference or linked reply to check the manual review path. Confirm it appears as **To Check** in **Triage** and under **Unassigned Documents** in **Cases**.
+3. Test an incoming reply to a linked message or an incoming message with a valid case reference to verify automatic matching. Confirm it is attached to the expected case. In versions that automatically mark matched incoming messages as checked, confirm it also appears as **Checked** in **Triage**.
+4. Test sent messages with and without a valid case reference to verify that sent mail is filed correctly. The message with a reference should appear on the case, and the other should appear under **Unassigned Documents**. With automatic checking for outgoing mail enabled, both should appear as **Checked**.

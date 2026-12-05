@@ -1,6 +1,6 @@
 # Innoverius Documentation
 
-Write in English for users and administrators. Use the names readers see in the interface.
+Write in English for users. Use the names readers see in the interface.
 
 ## Main pages
 
@@ -9,15 +9,15 @@ Write in English for users and administrators. Use the names readers see in the 
 
 ## Objective
 
-<What users will be able to do.>
+<Describe what users will be able to do and explain why it matters.>
 
 ## Concepts
 
-<What users need to understand and why the feature is organized this way.>
+<Describe what users need to understand about the feature and explain why it is organized this way.>
 
 ## Setup
 
-<What administrators need to configure. Link to the relevant procedures.>
+<Describe exactly what users need to configure and explain why the configuration is needed. Link to the relevant procedures.>
 ```
 
 ## Administrative procedures
@@ -27,13 +27,15 @@ Use as many numbered steps as needed. Show how to confirm the task succeeded.
 ```markdown
 # <Verb + noun + context if needed>
 
-<What this achieves and why we do it this way.>
+## Objective
+
+<Describe what the procedure achieves and explain why it uses this approach.>
 
 ## Prerequisites
 
-- <What you need before starting. Omit if none.>
+- <Describe each prerequisite and explain why it is needed.>
 
 ## Steps
 
-1. <Describe an action. Explain key choices as needed.>
+1. <Describe the action in detail and explain why it is needed.>
 ```

@@ -8,23 +8,19 @@ Review email, link messages to cases, and coordinate follow-up from Innoverius s
 
 ## Concepts
 
-**Triage** provides a shared inbox for reviewing and routing email. The chatter keeps communication, internal notes, and activities on the relevant record once you know where the work belongs.
-
 ### Triage
+
+Use **Triage** to review incoming and sent email from personal and shared Outlook mailboxes. Innoverius can link a message to a case automatically if it replies to an email already on the case or contains a valid [case reference](../case-management.md#configure-the-case-reference-sequence) in the subject or body.
 
 | Stage | What it means |
 | --- | --- |
-| To Check | Review the email, assign it to a case where appropriate, and schedule any follow-up. |
-| Checked | The email has been handled or is being followed up within a case. |
-| Cancelled | The email is irrelevant. Automatic cleanup after seven days can be enabled under **Triage → Configuration → Settings**. |
-
-Innoverius can assign an email automatically when it replies to a message already stored on a case or contains a valid case reference in its subject or body. Automatic matching requires a reference of at least 10 characters. Enable **Outgoing Emails** in the same settings to mark outgoing mail **Checked** automatically. See [Case Management](../case-management.md#configure-the-case-reference-sequence) and [Configure mail autosave](configure-mail-autosave.md#verify-mail-import).
-
-### Mailboxes
-
-Mailboxes control which users can review imported mail and which servers supply it. Under **Triage → Configuration → Mailboxes**, use **Name** to identify the mailbox, **Users** to grant access, and **Servers** to choose its sources.
+| To Check | Review the message, link it to a case if needed and schedule any follow-up. |
+| Checked | The message has been handled or is being followed up within a case. |
+| Cancelled | The message needs no further action. |
 
 ### Chatter
+
+Use the **chatter** on a case or another record to keep conversations, internal notes and follow-up activities together. Odoo uses system mail to send notifications and route email replies back to the record.
 
 - **Send Message** sends a message from a record and keeps the conversation with that record. Notifications are available through the menu bar and **Discuss**.
 - **Followers** specify who receives updates and which events notify them.
@@ -33,9 +29,6 @@ Mailboxes control which users can review imported mail and which servers supply 
 
 ## Setup
 
-Configure the Microsoft 365 connection and mailboxes in this order so Innoverius can send, receive, and file correspondence.
-
-1. [Configure OAuth](configure-oauth.md) so Microsoft 365 can authorize Innoverius to use connected accounts.
-2. [Configure mail account](configure-mail-account.md) so replies, delivery failures, and notifications use the intended aliases.
-3. [Authorize mailservers](authorize-mailservers.md) to connect each account used for incoming or outgoing mail.
-4. [Configure mail autosave](configure-mail-autosave.md) so incoming and sent messages are saved in **Triage** and **Cases**.
+1. [Configure OAuth](configure-oauth.md) once for both mail connections.
+2. [Configure system mail for business communication](configure-system-mail.md) to handle notifications, replies and delivery failures.
+3. [Configure Triage mail for legal communication](configure-triage-mail.md) to import correspondence from personal and shared Outlook mailboxes.

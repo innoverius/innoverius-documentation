@@ -26,7 +26,7 @@ Register a Microsoft Entra application so Microsoft 365 can authorize Innoverius
 ### Set permissions and assign users
 
 1. In **API permissions → Add a permission → Microsoft Graph → Delegated permissions**, add `SMTP.Send` for sending mail and `IMAP.AccessAsUser.All` for accessing the mailbox. Keep the default `User.Read` permission for reading the signed-in user's profile.
-2. In **Microsoft Entra ID → Enterprise applications**, select the new app and open **Users and groups → Add user/group**. Select the people or groups who will use Outlook with Innoverius and click **Assign** to give them access to the application.
+2. In **Microsoft Entra ID → Enterprise applications**, select the new app and open **Users and groups → Add user/group**. If assignment is required, select the notifications account and the people who will connect personal or shared mailboxes. Click **Assign**. For a shared mailbox, assign the person who will sign in.
 
 ### Set the client secret in Innoverius
 
@@ -35,4 +35,4 @@ Register a Microsoft Entra application so Microsoft 365 can authorize Innoverius
 3. Click **Add**, then copy the secret’s **Value** immediately and store it securely so you can enter it in Innoverius.
 4. In **Settings → General Settings → E-mails**, enable **Use Custom Email Servers** and **Use Outlook Server**, then save to enable the Outlook connection settings.
 5. Enter the **Application (client) ID** as **Client ID** and the secret’s **Value** as **Client Secret**, then save so Innoverius can use the registered application.
-6. Verify OAuth by connecting an account and testing its connection as described in [Authorize mailservers](authorize-mailservers.md).
+6. Reopen **General Settings** and confirm the Outlook settings were saved. Test the notifications account when you [configure system mail for business communication](configure-system-mail.md). Reuse the same application when you [configure Triage mail for legal communication](configure-triage-mail.md).

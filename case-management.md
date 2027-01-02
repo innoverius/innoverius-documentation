@@ -18,7 +18,7 @@ A party is a contact acting in a specific capacity on a case. Use **Categories**
 
 Case documents can be files or text records. Both appear on the case so you can find correspondence alongside other documents. Each has a name, a date (upload date for a general document or sent date for an email), a filename where applicable, categories, and a case.
 
-Upload files manually, drag them into the list or kanban view, save them from the [Word add-in](legal-drafting/README.md), or import emails with [mail autosave](legal-communication/configure-mail-autosave.md).
+Upload files manually, drag them into the list or kanban view, save them from the [Word add-in](legal-drafting/README.md), or import emails with [Triage mail](legal-communication/configure-triage-mail.md).
 
 - **Open Document** opens a downloaded file with the configured default application.
 - **Extract Attachments** saves email attachments as separate documents.
@@ -42,7 +42,7 @@ Use these procedures to set up case identification and classification. Configure
 ### Configure the case reference sequence
 
 1. In **Settings → Technical → Sequences & Identifiers → Sequences**, open **Case Reference Number**. Keep the default prefix, `C/%(year)s%(month)s%(day)s/`, or define your own. Use a prefix and sequence that produce a complete reference of at least 10 characters so automatic matching can use it.
-2. Create a test case to check the generated reference. With [mail autosave](legal-communication/configure-mail-autosave.md) configured, test that an incoming email containing the reference in its subject or body is assigned to the case. If you use trust management, check that a transaction with the reference in its description is matched to the case.
+2. Create a test case to check the generated reference. With [Triage mail](legal-communication/configure-triage-mail.md) configured, test that an incoming email containing the reference in its subject or body is assigned to the case. If you use trust management, check that a transaction with the reference in its description is matched to the case.
 
 ### Configure categories
 

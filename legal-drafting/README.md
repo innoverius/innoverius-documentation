@@ -24,7 +24,7 @@ When you open a document from Innoverius in Word, the add-in identifies its sour
 - Add case parties as recipients and attach documents from a case.
 - Use Legal Intelligence to draft, review, and analyse correspondence.
 
-Incoming mail can be imported and linked automatically through [Triage](../legal-communication/README.md) once [mail autosave](../legal-communication/configure-mail-autosave.md) is configured.
+Incoming mail can be imported and linked automatically through [Triage](../legal-communication/README.md) once [Triage mail](../legal-communication/configure-triage-mail.md) is configured.
 
 ## Setup
 

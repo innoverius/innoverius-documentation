@@ -9,9 +9,8 @@ Choose a feature to learn what you can do with it and how to set it up.
 ## [Legal Communication](legal-communication/README.md)
 
 - [Configure OAuth](legal-communication/configure-oauth.md)
-- [Configure mail account](legal-communication/configure-mail-account.md)
-- [Authorize mailservers](legal-communication/authorize-mailservers.md)
-- [Configure mail autosave](legal-communication/configure-mail-autosave.md)
+- [Configure system mail for business communication](legal-communication/configure-system-mail.md)
+- [Configure Triage mail for legal communication](legal-communication/configure-triage-mail.md)
 
 ## [Legal Drafting](legal-drafting/README.md)
 
